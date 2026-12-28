@@ -114,3 +114,11 @@ After successful caching, the core applications and imported local media work wi
 The default configuration uses a clean npm install and production build, publishes `dist/ng-os`, and includes SPA fallback, manifest/service-worker content types, controlled cache headers, CSP, and security headers. Deploy from the desired branch with the checked-in `netlify.toml`. HTTPS is required outside localhost for service workers.
 
 A local build does not prove that Netlify deployment, real-device installation, or Safari/iOS standalone launch succeeded. Consult [the test report](docs/TEST_REPORT.md) for verified results and remaining checks.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2023-2026 [Abhishek Verma](https://axvrma.com).
+
+You are welcome to use, change and share this code. If you redistribute it or something built from it, keep the license and the attribution in [NOTICE](NOTICE), and state what you changed. Suggested credit:
+
+> Based on [Feature OS](https://github.com/axvrma/feature-os) by [Abhishek Verma](https://axvrma.com)

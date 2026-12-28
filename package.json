@@ -19,6 +19,8 @@
     "serve:e2e": "node scripts/serve-production.mjs --e2e"
   },
   "private": true,
+  "license": "Apache-2.0",
+  "author": "Abhishek Verma (https://axvrma.com)",
   "engines": {
     "node": ">=22.22.3"
   },
