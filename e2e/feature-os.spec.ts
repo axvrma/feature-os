@@ -248,7 +248,7 @@ function wavFixture(): Buffer {
   return bytes;
 }
 const pngFixture = Buffer.from(
-  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jZQAAAABJRU5ErkJggg==',
+  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNQ9kn7DwADQAHVcmvS6wAAAABJRU5ErkJggg==',
   'base64',
 );
 
