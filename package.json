@@ -60,6 +60,8 @@
     "typescript-eslint": "^8.72.2"
   },
   "overrides": {
-    "minimatch@>=7 <11.0.1": "^11.0.5"
+    "http-proxy-middleware": "^4.2.2",
+    "minimatch@>=7 <11.0.1": "^11.0.5",
+    "terser": "^5.51.4"
   }
 }
